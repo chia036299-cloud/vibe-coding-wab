@@ -90,12 +90,13 @@
     .portfolio-item{margin:0;border:1px solid var(--line);border-radius:12px;overflow:hidden;background:#FFFCF5}
     .portfolio-item video,.portfolio-item img{display:block;width:100%;height:clamp(260px,36vw,520px);object-fit:cover}
     .portfolio-item figcaption{padding:14px 18px;color:#3E4A2C;font-weight:600}
+    .portfolio-item--wide{grid-column:span 2}
     .primary:hover,.card:hover{transform:none}
     .card,.case,.article,.portfolio-item{transition:border-color .25s,box-shadow .25s}
     .case:hover,.article:hover,.portfolio-item:hover{box-shadow:0 16px 36px #26301b24}
     .button,.links a,.brand,.card,.case,.article,.portfolio-item{will-change:transform}
     @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;transition-duration:.01ms!important;animation-duration:.01ms!important;animation-iteration-count:1!important}}
-    @media(max-width:760px){.portfolio-grid{grid-template-columns:1fr}}
+    @media(max-width:760px){.portfolio-grid{grid-template-columns:1fr}.portfolio-item--wide{grid-column:auto}}
   </style>
   <style>
     /* Taste redesign: calm, high-contrast consulting identity with one cobalt accent. */
@@ -145,7 +146,7 @@
 <section class="contact" id="contact"><div class="wrap contact-box"><div><div class="eyebrow">Let's build</div><h2>有一個值得被 AI 解決的問題？</h2><p>無論是 AI 導入策略、流程自動化，或產品想法驗證，歡迎分享你正在面對的挑戰。我們從一場聚焦的對話開始。</p></div><div class="contact-list"><a class="button primary" href="mailto:hello@example.com?subject=AI%20合作洽詢">Email 洽詢 ↗</a><a class="button ghost" style="color:var(--navy);border-color:#8ea7d4" href="#home">回到首頁 ↑</a></div></div></section>
 <footer><div class="wrap footer-inner"><div>© 2026 陳芃仁 / AI Strategy</div><span>生成式 AI・自動化・企業導入</span></div></footer>
 <script>document.getElementById('menu').addEventListener('click',()=>{const b=document.getElementById('menu'),e=document.getElementById('primary-navigation'),isOpen=e.style.display==='flex';e.style.display=isOpen?'none':'flex';e.style.cssText+=';position:absolute;top:70px;right:20px;background:#26301B;padding:18px;flex-direction:column;border:1px solid #66794A;border-radius:8px;';b.setAttribute('aria-expanded',String(!isOpen));b.setAttribute('aria-label',isOpen?'開啟選單':'關閉選單');});</script>
-<section class="portfolio" id="portfolio"><div class="wrap"><div class="section-head"><div class="eyebrow">Portfolio</div><h2>作品集展示</h2><p>以純畫面呈現近期作品與視覺成果。</p></div><div class="portfolio-grid"><figure class="portfolio-item"><video autoplay muted loop playsinline preload="metadata" aria-label="作品集影片展示"><source src="14912690_2160_3840_30fps.mp4" type="video/mp4">您的瀏覽器不支援影片播放。</video><figcaption>動態作品展示</figcaption></figure><figure class="portfolio-item"><img src="pexels-tringuyen-37912024.jpg" alt="作品集靜態視覺展示" loading="lazy" decoding="async"><figcaption>視覺作品展示</figcaption></figure></div></div></section>
+<section class="portfolio" id="portfolio"><div class="wrap"><div class="section-head"><div class="eyebrow">Portfolio</div><h2>作品集展示</h2><p>以純畫面呈現近期作品與視覺成果。</p></div><div class="portfolio-grid"><figure class="portfolio-item portfolio-item--wide"><video autoplay muted loop playsinline preload="metadata" aria-label="來大自然裡好好休息一晚影片作品"><source src="陳芃仁-來大自然裡 好好休息一晚.mp4" type="video/mp4">您的瀏覽器不支援影片播放。</video></figure><figure class="portfolio-item"><img src="陳芃仁-髮廊校園招募計畫.png" alt="髮廊校園招募計畫作品" loading="lazy" decoding="async"></figure><figure class="portfolio-item"><img src="AI 助攻，思考在我.png" alt="AI 助攻視覺作品" loading="lazy" decoding="async"></figure><figure class="portfolio-item"><img src="儀錶版.png" alt="儀錶版視覺作品" loading="lazy" decoding="async"></figure><figure class="portfolio-item"><img src="陳芃仁-餅乾DM.png" alt="餅乾 DM 視覺作品" loading="lazy" decoding="async"></figure></div></div></section>
 <script>
 window.addEventListener('DOMContentLoaded', () => {
   if (!window.gsap || !window.ScrollTrigger) return;
