@@ -63,6 +63,8 @@
   </script>
   <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Noto+Sans+TC:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <script defer src="https://cdn.jsdelivr.net/npm/gsap@3.14.2/dist/gsap.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/gsap@3.14.2/dist/ScrollTrigger.min.js"></script>
   <style>
     :root{--ink:#0b1220;--navy:#101b35;--blue:#2769ff;--cyan:#78e5ff;--cloud:#f4f7fb;--line:#dce4ef;--muted:#5b6678}*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;color:var(--ink);background:var(--cloud);font-family:"Noto Sans TC",sans-serif;line-height:1.7}a{color:inherit;text-decoration:none}.wrap{width:min(1120px,calc(100% - 40px));margin:auto}.nav{height:76px;display:flex;align-items:center;justify-content:space-between;position:relative;z-index:2}.brand{font-size:18px;font-weight:700;letter-spacing:.05em}.brand span{color:var(--blue)}.links{display:flex;gap:26px;color:#c5cfdf;font-size:14px}.links a:hover{color:#fff}.menu{display:none;border:0;background:transparent;color:#fff;font-size:24px}.hero{color:#fff;background:radial-gradient(circle at 82% 16%,#294b97 0,transparent 28%),radial-gradient(circle at 55% 83%,#133a63 0,transparent 32%),var(--navy);min-height:650px;overflow:hidden;position:relative}.hero:after{content:"";width:440px;height:440px;position:absolute;right:-120px;bottom:-160px;border:1px solid #6e9bf83a;border-radius:50%;box-shadow:0 0 0 55px #6e9bf811,0 0 0 110px #6e9bf80b}.hero-grid{min-height:570px;display:grid;grid-template-columns:1.2fr .8fr;align-items:center;gap:48px;position:relative;z-index:1}.eyebrow{color:var(--cyan);font:500 12px "DM Mono",monospace;letter-spacing:.15em;text-transform:uppercase}h1{font-size:clamp(42px,6vw,76px);letter-spacing:-.055em;line-height:1.15;margin:15px 0 22px}.hero p{max-width:590px;color:#cbd6e7;font-size:18px}.actions{display:flex;gap:14px;flex-wrap:wrap;margin-top:34px}.button{display:inline-flex;align-items:center;gap:9px;padding:13px 20px;border-radius:8px;font-weight:600;font-size:15px;transition:.2s}.primary{background:#fff;color:var(--navy)}.primary:hover{transform:translateY(-2px);background:var(--cyan)}.ghost{border:1px solid #8ba3ca;color:#fff}.ghost:hover{border-color:#fff}.orbit{height:355px;position:relative;display:grid;place-items:center}.circle{width:270px;height:270px;border-radius:50%;border:1px solid #6f8ec246;display:grid;place-items:center;position:relative}.core{width:115px;height:115px;border-radius:50%;display:grid;place-items:center;text-align:center;background:linear-gradient(135deg,#377bff,#6ee1ff);color:var(--navy);font:500 13px "DM Mono",monospace;box-shadow:0 0 55px #3579ff75}.tag{position:absolute;padding:8px 11px;background:#17284a;border:1px solid #5270a5;border-radius:7px;font:12px "DM Mono",monospace;color:#d7e8ff}.t1{top:4px;right:9px}.t2{bottom:28px;right:-18px}.t3{bottom:-5px;left:2px}.t4{top:86px;left:-35px}section{padding:100px 0}.section-head{max-width:660px;margin-bottom:48px}h2{font-size:clamp(30px,4vw,46px);letter-spacing:-.045em;line-height:1.25;margin:10px 0 14px}.section-head p{color:var(--muted);margin:0}.proof{background:#fff;padding:27px 0;border-bottom:1px solid var(--line)}.proof-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:30px;list-style:none;margin:0;padding:0}.proof strong{display:block;font:500 13px "DM Mono",monospace;color:var(--blue)}.proof span{font-weight:600;font-size:15px}.about{background:#fff}.about-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:90px}.side-note{border-left:2px solid var(--blue);padding-left:19px;color:var(--muted);margin-top:23px}.about-copy{font-size:17px;color:#263247}.about-copy p:first-child{margin-top:0}.services{background:var(--cloud)}.service-keywords{display:flex;gap:12px;flex-wrap:wrap;list-style:none;margin:0 0 28px;padding:0}.service-keywords li{padding:8px 12px;border:1px solid var(--line);border-radius:7px;background:#FFFCF5;color:#3E4A2C;font-size:14px;font-weight:600}.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.card{min-height:250px;padding:30px;border:1px solid var(--line);background:#fff;border-radius:12px;transition:.25s}.card:hover{border-color:#8aaafa;transform:translateY(-4px);box-shadow:0 15px 34px #14285e12}.number{color:var(--blue);font:500 13px "DM Mono",monospace}.card h3{font-size:21px;margin:17px 0 8px}.card p{color:var(--muted);font-size:15px;margin:0}.work{background:var(--navy);color:#fff}.work .section-head p{color:#bfccdd}.case-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.case{padding:26px;min-height:280px;border:1px solid #31486f;border-radius:12px;background:linear-gradient(150deg,#182746,#101b35)}.case small{color:var(--cyan);font:500 12px "DM Mono",monospace}.case h3{font-size:22px;line-height:1.4}.case p{color:#bdc8d8;font-size:14px}.outcome{margin-top:25px;color:#fff;font-weight:600;font-size:14px}.insights{background:#fff}.articles{display:grid;grid-template-columns:1.2fr .9fr .9fr;gap:18px}.article{border:1px solid var(--line);border-radius:11px;padding:25px;min-height:220px;background:var(--cloud)}.article:first-child{background:#e8f0ff}.article h3{margin:14px 0 8px;line-height:1.45;font-size:22px}.article p{color:var(--muted);font-size:14px}.article a{color:var(--blue);font-weight:600;font-size:14px}.contact{padding:95px 0;background:#e8f0ff}.contact-box{display:flex;justify-content:space-between;gap:30px;align-items:end}.contact-box p{color:var(--muted);max-width:650px}.contact-list{display:flex;gap:11px;flex-wrap:wrap}footer{padding:30px 0;background:var(--navy);color:#becbdd;font-size:13px}.footer-inner{display:flex;justify-content:space-between;gap:20px}.footer-inner span{color:#6f86aa}@media(max-width:760px){.links{display:none}.menu{display:block}.hero-grid,.about-grid{grid-template-columns:1fr}.hero-grid{padding:70px 0 55px;gap:15px}.orbit{height:265px;transform:scale(.8);margin:-15px 0 -35px}.proof-grid,.cards,.case-grid,.articles{grid-template-columns:1fr}.proof-grid{gap:15px}.about-grid{gap:24px}.contact-box,.footer-inner{display:block}.contact-list{margin-top:23px}section{padding:70px 0}}
   </style>
@@ -88,6 +90,11 @@
     .portfolio-item{margin:0;border:1px solid var(--line);border-radius:12px;overflow:hidden;background:#FFFCF5}
     .portfolio-item video,.portfolio-item img{display:block;width:100%;height:clamp(260px,36vw,520px);object-fit:cover}
     .portfolio-item figcaption{padding:14px 18px;color:#3E4A2C;font-weight:600}
+    .primary:hover,.card:hover{transform:none}
+    .card,.case,.article,.portfolio-item{transition:border-color .25s,box-shadow .25s}
+    .case:hover,.article:hover,.portfolio-item:hover{box-shadow:0 16px 36px #26301b24}
+    .button,.links a,.brand,.card,.case,.article,.portfolio-item{will-change:transform}
+    @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;transition-duration:.01ms!important;animation-duration:.01ms!important;animation-iteration-count:1!important}}
     @media(max-width:760px){.portfolio-grid{grid-template-columns:1fr}}
   </style>
 </head>
@@ -102,4 +109,54 @@
 <footer><div class="wrap footer-inner"><div>© 2026 陳芃仁 / AI Strategy</div><span>生成式 AI・自動化・企業導入</span></div></footer>
 <script>document.getElementById('menu').addEventListener('click',()=>{const b=document.getElementById('menu'),e=document.getElementById('primary-navigation'),isOpen=e.style.display==='flex';e.style.display=isOpen?'none':'flex';e.style.cssText+=';position:absolute;top:70px;right:20px;background:#26301B;padding:18px;flex-direction:column;border:1px solid #66794A;border-radius:8px;';b.setAttribute('aria-expanded',String(!isOpen));b.setAttribute('aria-label',isOpen?'開啟選單':'關閉選單');});</script>
 <section class="portfolio" id="portfolio"><div class="wrap"><div class="section-head"><div class="eyebrow">Portfolio</div><h2>作品集展示</h2><p>以純畫面呈現近期作品與視覺成果。</p></div><div class="portfolio-grid"><figure class="portfolio-item"><video autoplay muted loop playsinline preload="metadata" aria-label="作品集影片展示"><source src="14912690_2160_3840_30fps.mp4" type="video/mp4">您的瀏覽器不支援影片播放。</video><figcaption>動態作品展示</figcaption></figure><figure class="portfolio-item"><img src="pexels-tringuyen-37912024.jpg" alt="作品集靜態視覺展示" loading="lazy" decoding="async"><figcaption>視覺作品展示</figcaption></figure></div></div></section>
+<script>
+window.addEventListener('DOMContentLoaded', () => {
+  if (!window.gsap || !window.ScrollTrigger) return;
+  const { gsap, ScrollTrigger } = window;
+  gsap.registerPlugin(ScrollTrigger);
+  const mm = gsap.matchMedia();
+
+  mm.add('(prefers-reduced-motion: no-preference)', () => {
+    const intro = gsap.timeline({ defaults: { duration: 0.72, ease: 'power3.out' } });
+    intro
+      .from('.nav', { y: -22, autoAlpha: 0 })
+      .from('.hero .eyebrow', { y: 22, autoAlpha: 0 }, '-=0.34')
+      .from('.hero h1', { y: 36, autoAlpha: 0 }, '-=0.46')
+      .from('.hero p', { y: 24, autoAlpha: 0 }, '-=0.48')
+      .from('.hero .actions a', { y: 18, autoAlpha: 0, stagger: 0.12 }, '-=0.4')
+      .from('.orbit', { scale: 0.86, rotation: -5, autoAlpha: 0, duration: 0.95 }, '-=0.7');
+
+    gsap.to('.core', { scale: 1.045, duration: 2.1, ease: 'sine.inOut', repeat: -1, yoyo: true });
+
+    const revealItems = gsap.utils.toArray([
+      '.proof-grid > li', '.section-head', '.about-grid > div', '.service-keywords li',
+      '.card', '.case', '.article', '.contact-box > div', '.portfolio-item'
+    ]);
+    gsap.set(revealItems, { autoAlpha: 0, y: 28 });
+    ScrollTrigger.batch(revealItems, {
+      start: 'top 86%', once: true, interval: 0.12,
+      onEnter: batch => gsap.to(batch, {
+        autoAlpha: 1, y: 0, duration: 0.7, ease: 'power3.out', stagger: 0.11, overwrite: 'auto'
+      })
+    });
+
+    gsap.utils.toArray('a.button, .links a, .brand, .card, .case, .article, .portfolio-item').forEach(element => {
+      const isCard = element.matches('.card, .case, .article, .portfolio-item');
+      const rest = () => gsap.to(element, { y: 0, scale: 1, duration: 0.34, ease: 'power2.out', overwrite: 'auto' });
+      const lift = () => gsap.to(element, {
+        y: isCard ? -7 : -3, scale: isCard ? 1.015 : 1.025, duration: 0.28, ease: 'power2.out', overwrite: 'auto'
+      });
+      element.addEventListener('mouseenter', lift);
+      element.addEventListener('mouseleave', rest);
+      element.addEventListener('focus', lift);
+      element.addEventListener('blur', rest);
+    });
+
+    const refresh = () => ScrollTrigger.refresh();
+    window.addEventListener('load', refresh, { once: true });
+    document.fonts?.ready.then(refresh);
+    return () => window.removeEventListener('load', refresh);
+  });
+});
+</script>
 </body></html>
