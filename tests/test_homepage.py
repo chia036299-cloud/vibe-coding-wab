@@ -8,6 +8,7 @@ ROOT = Path(__file__).resolve().parents[1]
 INDEX = ROOT / "index.html"
 HERO_IMAGE = ROOT / "assets/images/brand-v2/architectural-threshold.png"
 HERO_WEBP = ROOT / "assets/images/brand-v2/architectural-threshold.webp"
+DASHBOARD_IMAGE = ROOT / "assets/images/儀錶版.png"
 
 
 class PageParser(HTMLParser):
@@ -61,7 +62,7 @@ class HomepageHeroTests(unittest.TestCase):
             for element in self.parser.elements
             if element["tag"] == "h1"
         ]
-        self.assertEqual(headlines, ["把問題拆開， 讓成長發生。"])
+        self.assertEqual(headlines, ["用ai賦能，一同邁向下個十年"])
 
         primary_actions = [
             element
@@ -72,6 +73,20 @@ class HomepageHeroTests(unittest.TestCase):
         ]
         self.assertEqual(len(primary_actions), 1)
         self.assertEqual(primary_actions[0]["attrs"].get("href"), "#contact")
+
+    def test_first_screen_keeps_only_the_primary_action(self):
+        hero_action_links = [
+            element
+            for element in self.parser.elements
+            if element["tag"] == "a"
+            and "hero-copy" in element["ancestor_classes"]
+            and "actions" in element["ancestor_classes"]
+        ]
+        self.assertEqual(len(hero_action_links), 1)
+        self.assertEqual(
+            normalized(hero_action_links[0]["text"]),
+            "開始策略對話 →",
+        )
 
     def test_header_navigation_has_no_visible_logo_lockup(self):
         navigation_links = [
@@ -140,6 +155,33 @@ class HomepageHeroTests(unittest.TestCase):
         width, height = struct.unpack(">II", signature[16:24])
         self.assertGreaterEqual(width, 1000)
         self.assertGreater(height, width)
+
+    def test_dashboard_portfolio_uses_cropped_png_artwork(self):
+        dashboard_images = [
+            element
+            for element in self.parser.elements
+            if element["tag"] == "img"
+            and element["attrs"].get("alt") == "儀錶版視覺作品"
+        ]
+        self.assertEqual(len(dashboard_images), 1)
+        self.assertEqual(
+            dashboard_images[0]["attrs"].get("src"),
+            "assets/images/儀錶版.png",
+        )
+        self.assertIn(
+            "portfolio-item--dashboard",
+            dashboard_images[0]["parent_classes"],
+        )
+        self.assertTrue(DASHBOARD_IMAGE.is_file())
+
+        with DASHBOARD_IMAGE.open("rb") as image_file:
+            signature = image_file.read(24)
+
+        self.assertEqual(signature[:8], b"\x89PNG\r\n\x1a\n")
+        width, height = struct.unpack(">II", signature[16:24])
+        self.assertGreaterEqual(width, 1600)
+        self.assertGreater(width / height, 1.6)
+        self.assertLess(width / height, 1.8)
 
     def test_first_screen_offers_an_optimized_webp_image(self):
         webp_sources = [
