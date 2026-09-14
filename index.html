@@ -134,7 +134,7 @@
     .hero-method{display:grid;grid-template-columns:repeat(3,1fr);width:min(760px,62vw);margin:0 0 0 auto;padding:24px 0 0;border-top:1px solid rgb(248 245 239 / .38);color:var(--surface);list-style:none;text-shadow:0 2px 18px rgb(27 26 24 / .5)}
     .hero-method li{min-height:88px;padding:0 24px;border-left:1px solid rgb(248 245 239 / .26)}.hero-method li:first-child{padding-left:0;border-left:0}.hero-method small{display:block;color:#D5A08F;font:500 12px "DM Mono",monospace;letter-spacing:.08em}.hero-method strong{display:block;margin:4px 0 2px;font-family:"Noto Serif TC","Songti TC",serif;font-size:22px;letter-spacing:.08em}.hero-method span{color:rgb(248 245 239 / .82);font-size:12px;line-height:1.55}
     section{padding:124px 0}
-    .about,.insights{background:var(--surface)}.services,.portfolio{background:var(--cloud)}.about-grid{gap:112px}.about-copy{font-size:17px;line-height:1.95;color:var(--muted)}.side-note{max-width:360px;border-left-color:var(--brick);color:var(--muted)}
+    .about{background:var(--surface)}.services{background:var(--cloud)}.about-grid{gap:112px}.about-copy{font-size:17px;line-height:1.95;color:var(--muted)}.side-note{max-width:360px;border-left-color:var(--brick);color:var(--muted)}
     h2{max-width:760px;font-family:"Noto Serif TC","Songti TC",serif;font-size:clamp(31px,3.7vw,51px);font-weight:700;letter-spacing:-.052em;line-height:1.25}
     .section-head{max-width:720px;margin-bottom:56px}.section-head p{max-width:620px;font-size:16px;line-height:1.85;color:var(--muted)}
     .brand span,.proof strong,.number,.article a{color:inherit}.number,.article a{color:var(--brick)}
@@ -143,14 +143,39 @@
     .card h3,.case h3,.article h3{font-weight:700;letter-spacing:-.037em}.card p,.article p{color:var(--muted);line-height:1.8}.number,.case small{font-size:11px;letter-spacing:.09em}
     .work,footer{background:var(--navy);color:var(--surface)}.work .eyebrow,.case small{color:#D5A08F}.work .section-head p,.case p{color:#C9C2B8}
     .case-grid{grid-template-columns:1.12fr .88fr 1fr;gap:16px}.case{min-height:292px;padding:30px;border-color:#4A4540;background:linear-gradient(150deg,#302D2A,var(--navy));color:var(--surface)}.outcome{color:var(--surface);font-size:13px}
-    .articles{gap:16px}.article{min-height:236px;padding:28px}.article:first-child{background:linear-gradient(145deg,rgb(154 73 57 / .1),var(--panel) 72%)}.article a{display:inline-block;margin-top:6px}
+    .light-continuum{--beam-progress:1;--portfolio-light:.82;position:relative;overflow:hidden;background:var(--surface)}
+    .insights{position:relative;z-index:2;padding:124px 0 70px;overflow:hidden;background:var(--surface)}
+    .insights .section-head{position:relative;z-index:3;margin-bottom:18px}.insights .section-head h2{max-width:680px}
+    .insight-path{position:relative;isolation:isolate;display:grid;grid-template-columns:repeat(12,minmax(0,1fr));grid-template-rows:repeat(3,minmax(190px,1fr));min-height:720px;margin-top:12px}
+    .insight-path:before{content:"";position:absolute;z-index:-2;top:37%;left:-18%;width:138%;height:220px;background:linear-gradient(90deg,transparent 0,rgb(226 207 166 / .12) 14%,rgb(226 207 166 / .5) 51%,rgb(255 248 226 / .72) 68%,transparent 100%);opacity:var(--beam-progress);transform:rotate(-17deg);filter:blur(10px);pointer-events:none}
+    .insight-path:after{content:"";position:absolute;z-index:-1;top:51%;left:-8%;width:120%;height:1px;background:linear-gradient(90deg,rgb(170 167 159 / .12),rgb(170 135 81 / .56),rgb(170 167 159 / .42));transform:rotate(-17deg) scaleX(var(--beam-progress));transform-origin:right center;pointer-events:none}
+    .insight-node{position:relative;z-index:2;align-self:start;min-height:220px;padding:22px 24px 22px 34px;color:var(--ink);opacity:.52;transition:opacity .35s ease,transform .35s ease}
+    .insight-node:before{content:"";position:absolute;top:25px;left:0;width:11px;height:11px;border:2px solid var(--surface);border-radius:50%;background:var(--stone);box-shadow:0 0 0 1px rgb(170 167 159 / .52);transition:background-color .35s ease,box-shadow .35s ease,transform .35s ease}
+    .insight-node:after{content:"";position:absolute;top:36px;bottom:8px;left:5px;width:1px;background:rgb(170 167 159 / .48)}
+    .insight-node--01{grid-column:7/13;grid-row:1}.insight-node--02{grid-column:4/10;grid-row:2}.insight-node--03{grid-column:1/7;grid-row:3}
+    .insight-index{color:var(--stone);font:400 clamp(48px,5.6vw,78px)/.88 "Noto Serif TC","Songti TC",serif;letter-spacing:-.06em;transition:color .35s ease}
+    .insight-stage{margin:12px 0 9px;color:var(--muted);font:600 11px "DM Mono",monospace;letter-spacing:.16em}
+    .insight-node h3{max-width:520px;margin:0;font-family:"Noto Serif TC","Songti TC",serif;font-size:clamp(23px,2.15vw,34px);font-weight:700;line-height:1.38;letter-spacing:-.035em;text-wrap:balance}
+    .insight-summary{max-width:500px;max-height:0;margin:0;overflow:hidden;color:var(--muted);font-size:14px;line-height:1.8;opacity:0;transform:translateY(9px);transition:max-height .45s ease,margin .45s ease,opacity .35s ease,transform .35s ease}
+    .insight-link{display:inline-block;margin-top:14px;border-bottom:1px solid currentColor;color:var(--stone);font-size:13px;font-weight:600;transition:color .25s ease}
+    .insight-node:is(.is-lit,:hover,:focus-within){opacity:1;transform:translateY(-3px)}
+    .insight-node:is(.is-lit,:hover,:focus-within):before{background:var(--brick);box-shadow:0 0 0 1px var(--brick),0 0 28px rgb(170 135 81 / .72);transform:scale(1.08)}
+    .insight-node:is(.is-lit,:hover,:focus-within) .insight-index,.insight-node:is(.is-lit,:hover,:focus-within) .insight-stage,.insight-node:is(.is-lit,:hover,:focus-within) .insight-link{color:var(--brick)}
+    .insight-node:is(.is-lit,:hover,:focus-within) .insight-summary{max-height:100px;margin-top:12px;opacity:1;transform:translateY(0)}
+    .portfolio{position:relative;z-index:1;padding-top:152px;background:radial-gradient(circle at 12% 0%,rgb(232 216 180 / .44) 0,transparent 38%),var(--cloud)}
+    .portfolio:before{content:"";position:absolute;top:-150px;left:-12%;width:70%;height:460px;background:linear-gradient(112deg,transparent 9%,rgb(232 216 180 / .1) 28%,rgb(244 231 198 / .56) 51%,transparent 76%);opacity:var(--portfolio-light);transform:rotate(-7deg);filter:blur(12px);pointer-events:none}
+    .portfolio:after{content:"";position:absolute;top:0;left:0;width:38%;height:1px;background:linear-gradient(90deg,rgb(170 135 81 / .5),transparent);transform:scaleX(var(--beam-progress));transform-origin:left;pointer-events:none}
+    .portfolio>.wrap{position:relative;z-index:2}.portfolio .section-head{transition:filter .45s ease,text-shadow .45s ease}.portfolio.is-illuminated .section-head{filter:brightness(1.04);text-shadow:0 0 30px rgb(232 216 180 / .55)}
     .contact{padding:112px 0;background:linear-gradient(180deg,var(--surface),rgb(170 135 81 / .12))}.contact-box{padding:42px;border:1px solid var(--line);border-radius:var(--radius);background:rgb(248 245 239 / .74);box-shadow:inset 0 1px 0 rgb(255 255 255 / .65),0 20px 55px rgb(27 26 24 / .055)}.contact-box p{color:var(--muted)}
     footer{padding:34px 0;border-top:1px solid #4A4540}.footer-inner span{color:#AFA79D}
-    .portfolio-item{overflow:hidden}.portfolio-item figcaption{padding:16px 19px;color:var(--ink);font-size:14px}.portfolio-item video,.portfolio-item img{filter:saturate(.7) contrast(1.03)}
-    a:focus-visible,button:focus-visible{outline:3px solid var(--brick);outline-offset:4px}.button:active{transform:translateY(1px) scale(.985)!important}
+    .portfolio-item{position:relative;overflow:hidden;opacity:.86;outline:none;transition:border-color .35s ease,box-shadow .4s ease,opacity .4s ease,transform .4s ease}.portfolio-item figcaption{padding:16px 19px;color:var(--ink);font-size:14px}.portfolio-item video,.portfolio-item img{filter:saturate(.58) brightness(.86) contrast(1.04);transform:scale(1.002);transition:filter .5s ease,transform .7s cubic-bezier(.2,.75,.25,1)}
+    .portfolio-item:is(:hover,:focus-visible){z-index:2;border-color:rgb(170 135 81 / .7);box-shadow:0 22px 54px rgb(125 57 46 / .16),0 0 70px rgb(232 216 180 / .52);opacity:1;transform:translateY(-5px)}
+    .portfolio-item:is(:hover,:focus-visible) video,.portfolio-item:is(:hover,:focus-visible) img{filter:saturate(.94) brightness(1.06) contrast(1.02);transform:scale(1.018)}
+    .portfolio-grid:has(.portfolio-item:is(:hover,:focus-visible)) .portfolio-item:not(:is(:hover,:focus-visible)){opacity:.54}
+    a:focus-visible,button:focus-visible,.portfolio-item:focus-visible{outline:3px solid var(--brick);outline-offset:4px}.button:active{transform:translateY(1px) scale(.985)!important}
     @media (prefers-reduced-transparency:reduce){.contact-box{background:var(--surface)}}
     @media(max-width:1080px){
-      .hero-copy-inner{width:min(570px,52vw);margin-left:clamp(220px,25vw,300px)}.hero-method{width:min(700px,68vw)}.links{gap:18px}
+      .hero-copy-inner{width:min(570px,52vw);margin-left:clamp(220px,25vw,300px)}.hero-method{width:min(700px,68vw)}.links{gap:18px}.insight-path{grid-template-rows:repeat(3,minmax(205px,1fr))}.insight-node--01{grid-column:6/13}.insight-node--02{grid-column:3/10}.insight-node--03{grid-column:1/8}
     }
     @media(max-width:760px){
       .wrap{width:min(100% - 32px,1180px)}.nav{height:68px;padding:0 18px}
@@ -158,8 +183,9 @@
       .hero,.hero-stage,.hero-copy{min-height:100dvh}.hero-media img{object-position:57% center}
       .hero-copy{padding:116px 20px 22px}.hero-copy-inner{align-self:center;width:min(72vw,330px);margin:0 4vw 0 auto}.hero .eyebrow{margin-left:38px;font-size:9px;letter-spacing:.13em}.hero h1{margin:17px 0 20px;font-size:clamp(42px,12vw,56px);letter-spacing:-.07em}.hero h1 span:first-child{margin-left:28px}.hero p{font-size:14px;line-height:1.75}.actions{margin-top:26px;gap:18px}.button{min-height:46px;padding:11px 17px}.text-link{font-size:14px}
       .hero-method{width:100%;grid-template-columns:repeat(3,1fr);margin-top:34px;padding-top:16px}.hero-method li,.hero-method li:first-child{min-height:auto;padding:0 11px;border-top:0;border-left:1px solid rgb(248 245 239 / .24)}.hero-method li:first-child{padding-left:0;border-left:0}.hero-method strong{font-size:18px}.hero-method span{font-size:10px}
-      .cards,.case-grid{grid-template-columns:1fr}.card,.case{min-height:auto}.about-grid{gap:34px}section{padding:84px 0}.contact{padding:72px 0}.contact-box{padding:26px}.portfolio-grid{gap:16px}
+      .cards,.case-grid{grid-template-columns:1fr}.card,.case{min-height:auto}.about-grid{gap:34px}section{padding:84px 0}.insights{padding:84px 0 48px}.insights .section-head{margin-bottom:28px}.insight-path{display:block;min-height:auto;margin-top:0;padding-left:22px}.insight-path:before{top:-4%;left:-54px;width:150px;height:108%;transform:rotate(-7deg);background:linear-gradient(90deg,transparent,rgb(232 216 180 / .55),transparent)}.insight-path:after{top:0;bottom:0;left:13px;width:1px;height:100%;transform:scaleY(var(--beam-progress));transform-origin:top;background:linear-gradient(180deg,rgb(170 135 81 / .55),rgb(170 167 159 / .24))}.insight-node{min-height:0;margin-bottom:24px;padding:9px 0 30px 42px}.insight-node:before{top:16px;left:8px}.insight-node:after{top:28px;bottom:-24px;left:13px}.insight-node:last-child:after{display:none}.insight-index{font-size:48px}.insight-node h3{font-size:clamp(23px,7vw,31px)}.insight-summary{font-size:13px}.portfolio{padding-top:96px}.portfolio:before{top:-90px;left:-35%;width:110%;height:330px}.contact{padding:72px 0}.contact-box{padding:26px}.portfolio-grid{gap:16px}
     }
+    @media(prefers-reduced-motion:reduce){.insight-node{opacity:1;transform:none}.insight-summary{max-height:100px;margin-top:12px;opacity:1;transform:none}.portfolio-item{opacity:1}.portfolio-item video,.portfolio-item img{filter:saturate(.78) contrast(1.03);transform:none}}
   </style>
 </head>
 <body>
@@ -190,8 +216,10 @@
 <section class="about" id="about"><div class="wrap about-grid"><div><div class="eyebrow">About me</div><h2>技術的價值，來自被真正使用。</h2><div class="side-note">不只提供工具或建議，而是成為共同拆解問題、設計路徑與推動成果的夥伴。</div></div><div class="about-copy"><p>陳芃仁致力於探索人工智慧如何真正解決企業與個人的現實問題。我相信，AI 的價值不在於追逐技術名詞，而在於將複雜能力轉化為可執行、可衡量且能持續優化的工作流程。</p><p>從生成式 AI 應用、流程自動化到企業導入策略，我以使用者需求與商業成果為起點，協助團隊降低重複作業、加速決策，並建立具擴展性的數位能力。</p><p>我持續追蹤模型、開發工具與產業應用趨勢，同時重視資料安全、流程治理與組織協作，讓每項創新都能成為長期的成長動能。</p></div></div></section>
 <section class="services" id="services"><div class="wrap"><div class="section-head"><div class="eyebrow">Solutions</div><h2>從想法到成果，建立能持續進化的 AI 能力。</h2><p>依據組織目標、既有流程與團隊成熟度，規劃務實可行的導入路徑。</p></div><div class="cards"><article class="card"><div class="number">01 / AI STRATEGY</div><h3>AI 轉型策略</h3><p>盤點高價值場景，設計導入藍圖、優先順序與成效衡量方式。</p></article><article class="card"><div class="number">02 / WORKFLOW</div><h3>提示詞與自動化</h3><p>將重複作業重構為可靠流程，結合提示詞設計、知識庫與自動化工具。</p></article><article class="card"><div class="number">03 / PRODUCT</div><h3>AI 產品落地</h3><p>從需求探索、MVP 到迭代驗證，讓 AI 產品對使用者與商業目標都有效。</p></article></div></div></section>
 <section class="work" id="work"><div class="wrap"><div class="section-head"><div class="eyebrow">Selected work</div><h2>以可驗證的改變，呈現 AI 的影響力。</h2><p>以下為可替換的案例呈現範例；正式上線時可補入專案名稱與實際成果。</p></div><div class="case-grid"><article class="case"><small>CASE 01 / SERVICE</small><h3>智慧客服與知識庫流程設計</h3><p>整合常見問題、作業規範與服務情境，建立能持續更新的回覆架構。</p><div class="outcome">成果焦點：縮短回應時間，提升服務一致性</div></article><article class="case"><small>CASE 02 / OPERATIONS</small><h3>內部工作流程 AI 化</h3><p>重新梳理高頻、重複的行政與內容產製工作，打造團隊可共用的自動化流程。</p><div class="outcome">成果焦點：降低重工，釋放團隊產能</div></article><article class="case"><small>CASE 03 / PRODUCT</small><h3>AI 產品 MVP 策略與驗證</h3><p>以使用者痛點與商業假設為核心，定義 MVP 範圍、測試機制與迭代方向。</p><div class="outcome">成果焦點：加速驗證，聚焦投資決策</div></article></div></div></section>
-<section class="insights" id="insights"><div class="wrap"><div class="section-head"><div class="eyebrow">Insights</div><h2>把技術趨勢，翻譯成行動策略。</h2></div><div class="articles"><article class="article"><div class="number">FEATURED</div><h3>企業導入生成式 AI 前，先釐清的三個營運問題</h3><p>別急著選工具。從任務、資料與風險，建立真正能落地的優先順序。</p><a href="#contact">閱讀觀點 →</a></article><article class="article"><div class="number">WORKFLOW</div><h3>讓提示詞成為可複製的團隊能力</h3><p>從個人技巧走向標準化流程的設計方法。</p><a href="#contact">閱讀觀點 →</a></article><article class="article"><div class="number">PRODUCT</div><h3>如何衡量 AI 專案是否真的有效？</h3><p>以效率、品質與採用率建立簡潔的驗證框架。</p><a href="#contact">閱讀觀點 →</a></article></div></div></section>
-<section class="portfolio" id="portfolio"><div class="wrap"><div class="section-head"><div class="eyebrow">Portfolio</div><h2>作品集展示</h2><p>以純畫面呈現近期作品與視覺成果。</p></div><div class="portfolio-grid"><figure class="portfolio-item portfolio-item--wide"><video autoplay muted loop playsinline preload="metadata" aria-label="來大自然裡好好休息一晚影片作品"><source src="assets/videos/陳芃仁-來大自然裡 好好休息一晚.mp4" type="video/mp4">您的瀏覽器不支援影片播放。</video></figure><figure class="portfolio-item"><img src="assets/images/陳芃仁-髮廊校園招募計畫.png" alt="髮廊校園招募計畫作品" loading="lazy" decoding="async"></figure><figure class="portfolio-item"><img src="assets/images/AI 助攻，思考在我.png" alt="AI 助攻視覺作品" loading="lazy" decoding="async"></figure><figure class="portfolio-item"><img src="assets/images/儀錶版.png" alt="儀錶版視覺作品" loading="lazy" decoding="async"></figure><figure class="portfolio-item"><img src="assets/images/陳芃仁-餅乾DM.png" alt="餅乾 DM 視覺作品" loading="lazy" decoding="async"></figure></div></div></section>
+<div class="light-continuum">
+<section class="insights" id="insights"><div class="wrap"><div class="section-head"><div class="eyebrow">Insights</div><h2>把技術趨勢，翻譯成行動策略。</h2></div><div class="insight-path" role="list" aria-label="觀點文章路徑"><article class="insight-node insight-node--01" role="listitem"><div class="insight-index" aria-hidden="true">01</div> <div class="insight-stage">看見問題</div><h3>企業導入生成式 AI 前，先釐清的三個營運問題</h3><p class="insight-summary">別急著選工具。從任務、資料與風險，建立真正能落地的優先順序。</p><a class="insight-link" href="#contact">閱讀觀點 →</a></article><article class="insight-node insight-node--02" role="listitem"><div class="insight-index" aria-hidden="true">02</div> <div class="insight-stage">建立方法</div><h3>讓提示詞成為可複製的團隊能力</h3><p class="insight-summary">從個人技巧走向標準化流程的設計方法。</p><a class="insight-link" href="#contact">閱讀觀點 →</a></article><article class="insight-node insight-node--03" role="listitem"><div class="insight-index" aria-hidden="true">03</div> <div class="insight-stage">驗證成果</div><h3>如何衡量 AI 專案是否真的有效？</h3><p class="insight-summary">以效率、品質與採用率建立簡潔的驗證框架。</p><a class="insight-link" href="#contact">閱讀觀點 →</a></article></div></div></section>
+<section class="portfolio" id="portfolio"><div class="wrap"><div class="section-head"><div class="eyebrow">Portfolio</div><h2>作品集展示</h2><p>以純畫面呈現近期作品與視覺成果。</p></div><div class="portfolio-grid"><figure class="portfolio-item portfolio-item--wide" tabindex="0" role="group" aria-label="作品：來大自然裡，好好休息一晚"><video autoplay muted loop playsinline preload="metadata" aria-label="來大自然裡好好休息一晚影片作品"><source src="assets/videos/陳芃仁-來大自然裡 好好休息一晚.mp4" type="video/mp4">您的瀏覽器不支援影片播放。</video></figure><figure class="portfolio-item" tabindex="0" role="group" aria-label="作品：髮廊校園招募計畫"><img src="assets/images/陳芃仁-髮廊校園招募計畫.png" alt="髮廊校園招募計畫作品" loading="lazy" decoding="async"></figure><figure class="portfolio-item" tabindex="0" role="group" aria-label="作品：AI 助攻，思考在我"><img src="assets/images/AI 助攻，思考在我.png" alt="AI 助攻視覺作品" loading="lazy" decoding="async"></figure><figure class="portfolio-item" tabindex="0" role="group" aria-label="作品：儀錶版"><img src="assets/images/儀錶版.png" alt="儀錶版視覺作品" loading="lazy" decoding="async"></figure><figure class="portfolio-item" tabindex="0" role="group" aria-label="作品：餅乾 DM"><img src="assets/images/陳芃仁-餅乾DM.png" alt="餅乾 DM 視覺作品" loading="lazy" decoding="async"></figure></div></div></section>
+</div>
 <section class="contact" id="contact"><div class="wrap contact-box"><div><div class="eyebrow">Let's build</div><h2>有一個值得被 AI 解決的問題？</h2><p>無論是 AI 導入策略、流程自動化，或產品想法驗證，歡迎分享你正在面對的挑戰。我們從一場聚焦的對話開始。</p></div><div class="contact-list"><a class="button primary" href="mailto:hello@example.com?subject=AI%20合作洽詢">Email 洽詢 ↗</a><a class="button ghost" style="color:var(--navy);border-color:#8ea7d4" href="#home">回到首頁 ↑</a></div></div></section>
 <footer><div class="wrap footer-inner"><div>© 2026 陳芃仁 / AI Strategy</div><span>生成式 AI・自動化・企業導入</span></div></footer>
 <script>document.getElementById('menu').addEventListener('click',()=>{const button=document.getElementById('menu'),navigation=document.getElementById('primary-navigation'),isOpen=navigation.classList.toggle('is-open');button.setAttribute('aria-expanded',String(isOpen));button.setAttribute('aria-label',isOpen?'關閉選單':'開啟選單');});</script>
@@ -218,9 +246,46 @@ window.addEventListener('DOMContentLoaded', () => {
       scrollTrigger: { trigger: '.hero', start: 'top top', end: 'bottom top', scrub: 0.8 }
     });
 
+    const continuum = document.querySelector('.light-continuum');
+    const portfolio = document.querySelector('.portfolio');
+    const insightNodes = gsap.utils.toArray('.insight-node');
+    const activateInsight = node => {
+      insightNodes.forEach(item => item.classList.toggle('is-lit', item === node));
+    };
+
+    if (continuum) {
+      gsap.set(continuum, { '--beam-progress': 0.12, '--portfolio-light': 0.16 });
+      gsap.to(continuum, {
+        '--beam-progress': 1,
+        ease: 'none',
+        scrollTrigger: { trigger: '.insights', start: 'top 72%', end: 'bottom 28%', scrub: 0.8 }
+      });
+      gsap.to(continuum, {
+        '--portfolio-light': 1,
+        ease: 'none',
+        scrollTrigger: {
+          trigger: '.portfolio', start: 'top 88%', end: 'top 42%', scrub: 0.8,
+          onEnter: () => portfolio?.classList.add('is-illuminated'),
+          onLeaveBack: () => portfolio?.classList.remove('is-illuminated')
+        }
+      });
+    }
+
+    if (insightNodes.length) {
+      activateInsight(insightNodes[0]);
+      insightNodes.forEach(node => {
+        ScrollTrigger.create({
+          trigger: node,
+          start: 'top 68%',
+          onEnter: () => activateInsight(node),
+          onEnterBack: () => activateInsight(node)
+        });
+      });
+    }
+
     const revealItems = gsap.utils.toArray([
       '.proof-grid > li', '.section-head', '.about-grid > div', '.service-keywords li',
-      '.card', '.case', '.article', '.contact-box > div', '.portfolio-item'
+      '.card', '.case', '.insight-node', '.contact-box > div', '.portfolio-item'
     ]);
     gsap.set(revealItems, { y: 28 });
     ScrollTrigger.batch(revealItems, {
@@ -230,8 +295,8 @@ window.addEventListener('DOMContentLoaded', () => {
       })
     });
 
-    gsap.utils.toArray('a.button, .links a, .brand, .card, .case, .article, .portfolio-item').forEach(element => {
-      const isCard = element.matches('.card, .case, .article, .portfolio-item');
+    gsap.utils.toArray('a.button, .links a, .brand, .card, .case, .portfolio-item').forEach(element => {
+      const isCard = element.matches('.card, .case, .portfolio-item');
       const rest = () => gsap.to(element, { y: 0, scale: 1, duration: 0.34, ease: 'power2.out', overwrite: 'auto' });
       const lift = () => gsap.to(element, {
         y: isCard ? -7 : -3, scale: isCard ? 1.015 : 1.025, duration: 0.28, ease: 'power2.out', overwrite: 'auto'

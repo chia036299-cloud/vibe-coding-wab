@@ -168,6 +168,44 @@ class HomepageHeroTests(unittest.TestCase):
         favicon_path = ROOT / favicons[0]["attrs"]["href"]
         self.assertTrue(favicon_path.is_file())
 
+    def test_insights_and_portfolio_form_one_light_path(self):
+        light_continuums = [
+            element
+            for element in self.parser.elements
+            if "light-continuum" in element["attrs"].get("class", "").split()
+        ]
+        self.assertEqual(len(light_continuums), 1)
+
+        connected_sections = [
+            element["attrs"].get("id")
+            for element in self.parser.elements
+            if element["tag"] == "section"
+            and "light-continuum" in element["ancestor_classes"]
+        ]
+        self.assertEqual(connected_sections, ["insights", "portfolio"])
+
+        insight_nodes = [
+            normalized(element["text"])
+            for element in self.parser.elements
+            if element["tag"] == "article"
+            and "insight-node" in element["attrs"].get("class", "").split()
+        ]
+        self.assertEqual(len(insight_nodes), 3)
+        self.assertTrue(insight_nodes[0].startswith("01 看見問題"))
+        self.assertTrue(insight_nodes[-1].startswith("03 驗證成果"))
+
+    def test_portfolio_items_support_keyboard_spotlighting(self):
+        portfolio_items = [
+            element
+            for element in self.parser.elements
+            if element["tag"] == "figure"
+            and "portfolio-item" in element["attrs"].get("class", "").split()
+        ]
+        self.assertGreater(len(portfolio_items), 0)
+        self.assertTrue(
+            all(element["attrs"].get("tabindex") == "0" for element in portfolio_items)
+        )
+
     def test_contact_and_footer_are_the_final_blocks_after_portfolio(self):
         page_landmarks = [
             (element["tag"], element["attrs"].get("id"))
