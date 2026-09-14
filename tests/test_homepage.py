@@ -206,6 +206,25 @@ class HomepageHeroTests(unittest.TestCase):
             all(element["attrs"].get("tabindex") == "0" for element in portfolio_items)
         )
 
+    def test_portfolio_heading_is_the_beam_target_without_a_detached_spot(self):
+        beam_targets = [
+            element
+            for element in self.parser.elements
+            if "portfolio-beam-target" in element["attrs"].get("class", "").split()
+            and "portfolio" in element["ancestor_classes"]
+        ]
+        detached_spots = [
+            element
+            for element in self.parser.elements
+            if "portfolio-light-hit" in element["attrs"].get("class", "").split()
+        ]
+        self.assertEqual(len(beam_targets), 1)
+        beam_target_text = normalized(beam_targets[0]["text"])
+        self.assertIn("Portfolio", beam_target_text)
+        self.assertIn("作品集展示", beam_target_text)
+        self.assertIn("以純畫面呈現近期作品與視覺成果。", beam_target_text)
+        self.assertEqual(detached_spots, [])
+
     def test_contact_and_footer_are_the_final_blocks_after_portfolio(self):
         page_landmarks = [
             (element["tag"], element["attrs"].get("id"))
