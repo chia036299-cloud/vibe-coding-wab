@@ -6,6 +6,7 @@
   <meta name="keywords" content="AI 策略,生成式 AI,流程自動化,企業 AI 導入,AI 顧問,提示詞設計,AI 產品">
   <meta name="author" content="陳芃仁">
   <link rel="canonical" href="https://chia036299-cloud.github.io/vibe-coding-wab/">
+  <link rel="icon" href="assets/images/brand-v2/favicon.svg" type="image/svg+xml">
   <title>陳芃仁｜AI 策略與流程自動化，驅動企業成長</title>
   <script type="application/ld+json">
   {
@@ -62,7 +63,7 @@
   }
   </script>
   <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&family=Noto+Sans+TC:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&family=Noto+Sans+TC:wght@400;500;600;700;800&family=Noto+Serif+TC:wght@600;700;900&display=swap" rel="stylesheet">
   <script defer src="https://cdn.jsdelivr.net/npm/gsap@3.14.2/dist/gsap.min.js"></script>
   <script defer src="https://cdn.jsdelivr.net/npm/gsap@3.14.2/dist/ScrollTrigger.min.js"></script>
   <style>
@@ -99,53 +100,100 @@
     @media(max-width:760px){.portfolio-grid{grid-template-columns:1fr}.portfolio-item--wide{grid-column:auto}}
   </style>
   <style>
-    /* Taste redesign: calm, high-contrast consulting identity with one cobalt accent. */
-    :root{--ink:#182230;--navy:#182230;--blue:#4a63c8;--cyan:#4a63c8;--cloud:#f3f5f8;--surface:#f8f9fb;--panel:#fcfcfd;--line:#dce2e9;--muted:#647184;--radius:18px}
+    /* Brand system v2: clarity through a precise cut and a restrained editorial palette. */
+    :root{
+      --ink:#1B1A18;--navy:#23211F;--blue:#9A4939;--cyan:#AA8751;
+      --cloud:#F3F0E8;--surface:#F8F5EF;--panel:#F5F1E9;--line:#D5CEC2;
+      --muted:#6C675F;--stone:#AAA79F;--brick:#9A4939;--brick-dark:#7D392E;
+      --gold:#AA8751;--radius:14px
+    }
     body{background:var(--cloud);font-family:"Manrope","Noto Sans TC",sans-serif;letter-spacing:-.012em}
     .wrap{width:min(1180px,calc(100% - 48px))}
-    .hero,.work,footer{background:var(--surface);color:var(--ink)}
-    .hero{min-height:640px;background:radial-gradient(circle at 84% 18%,rgb(74 99 200 / .14),transparent 25%),radial-gradient(circle at 66% 82%,rgb(74 99 200 / .07),transparent 29%),var(--surface)}
-    .hero:after{width:500px;height:500px;right:-140px;bottom:-205px;border-color:rgb(74 99 200 / .16);box-shadow:0 0 0 54px rgb(74 99 200 / .045),0 0 0 108px rgb(74 99 200 / .025)}
-    .nav{height:72px;border-bottom:1px solid rgb(220 226 233 / .72)}
-    .brand{font-size:16px;letter-spacing:-.025em}.brand span,.proof strong,.number,.article a{color:var(--blue)}
-    .links{color:var(--muted);gap:22px;font-size:13px}.links a{transition:color .2s ease}.links a:hover{color:var(--ink)}
-    .hero-grid{min-height:568px;grid-template-columns:1.08fr .92fr;gap:72px}
-    .eyebrow{color:var(--blue);font-size:11px;letter-spacing:.12em}.hero p,.work .section-head p,.case p{color:var(--muted)}
-    h1{max-width:700px;font-size:clamp(44px,5.4vw,72px);font-weight:800;letter-spacing:-.064em;line-height:1.08;margin:17px 0 24px}
-    h2{max-width:760px;font-size:clamp(31px,3.7vw,51px);font-weight:800;letter-spacing:-.052em;line-height:1.17}
-    .hero p{max-width:560px;font-size:17px;line-height:1.85}.actions{margin-top:36px;gap:12px}
-    .button{min-height:46px;padding:12px 19px;border-radius:999px;letter-spacing:-.015em;transition:background-color .22s ease,border-color .22s ease,color .22s ease,box-shadow .22s ease}
-    .primary{background:var(--blue);color:#f8f9fb;box-shadow:0 9px 22px rgb(74 99 200 / .18)}.primary:hover{background:#4059bc;box-shadow:0 12px 28px rgb(74 99 200 / .24)}
-    .ghost,.contact .ghost{background:rgb(252 252 253 / .7);border-color:var(--line)!important;color:var(--ink)!important}.ghost:hover{border-color:rgb(74 99 200 / .52)!important;background:var(--panel)}
-    .orbit{height:365px}.circle{width:286px;height:286px;border-color:rgb(74 99 200 / .24);background:rgb(252 252 253 / .35);box-shadow:inset 0 1px 0 rgb(255 255 255 / .62),0 25px 60px rgb(24 34 48 / .08)}
-    .core{width:124px;height:124px;background:linear-gradient(145deg,#6078df,#4059bc);color:#f8f9fb;box-shadow:0 18px 44px rgb(74 99 200 / .23)}.tag{background:rgb(252 252 253 / .85);border-color:var(--line);color:var(--ink);box-shadow:0 7px 20px rgb(24 34 48 / .06)}
-    section{padding:132px 0}.proof{padding:31px 0;background:var(--surface);border-color:var(--line)}.proof-grid{gap:44px}.proof span{font-size:14px;color:var(--ink)}
-    .about,.services,.insights,.portfolio,.contact{background:var(--surface)}.about-grid{gap:112px}.about-copy{font-size:17px;line-height:1.95;color:var(--muted)}.side-note{max-width:360px;border-left-color:var(--blue);color:var(--muted)}
+    .hero{min-height:100dvh;background:var(--navy);color:var(--surface);overflow:hidden;position:relative}
+    .hero:after{display:none}
+    .nav{width:100%;height:88px;padding:0 clamp(24px,4vw,60px);justify-content:flex-end;border-bottom:1px solid rgb(248 245 239 / .24);position:absolute;inset:0 0 auto;z-index:10;background:linear-gradient(180deg,rgb(27 26 24 / .36),transparent)}
+    .links{display:flex;gap:30px;color:var(--surface);font-size:13px;font-weight:600;letter-spacing:.06em;text-shadow:0 2px 18px rgb(27 26 24 / .46)}
+    .links a{position:relative;transition:color .22s ease}.links a:after{content:"";position:absolute;right:0;bottom:-8px;left:0;height:1px;background:#D5A08F;transform:scaleX(0);transform-origin:right;transition:transform .22s ease}.links a:hover{color:#F2C1B1}.links a:hover:after{transform:scaleX(1);transform-origin:left}
+    .menu{color:var(--surface)}
+    .hero-stage{position:relative;isolation:isolate;min-height:100dvh;overflow:hidden}
+    .hero-media{position:absolute;inset:0;z-index:-2;background:var(--navy)}
+    .hero-media:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgb(27 26 24 / .35) 0,transparent 23%,transparent 63%,rgb(27 26 24 / .62) 100%),radial-gradient(ellipse at 48% 48%,rgb(248 245 239 / .12),transparent 43%);pointer-events:none}
+    .hero-media picture{display:block;width:100%;height:100%}.hero-media img{display:block;width:100%;height:100%;object-fit:cover;object-position:center 47%;filter:saturate(.66) contrast(1.05) sepia(.04)}
+    .hero-copy{display:grid;grid-template-rows:minmax(0,1fr) auto;gap:34px;min-height:100dvh;padding:clamp(148px,18vh,210px) clamp(30px,5vw,78px) 38px;position:relative;z-index:2}
+    .hero-copy-inner{align-self:center;width:min(620px,47vw);margin-left:clamp(300px,29vw,520px);color:var(--ink);text-shadow:0 1px rgb(248 245 239 / .34)}
+    .eyebrow{color:var(--muted);font-size:11px;letter-spacing:.2em}
+    .hero .eyebrow{margin-left:clamp(44px,4vw,68px);color:var(--brick-dark)}
+    .hero h1{max-width:620px;margin:21px 0 25px;font-family:"Noto Serif TC","Songti TC",serif;font-size:clamp(52px,5.45vw,82px);font-weight:700;letter-spacing:-.075em;line-height:1.13;text-wrap:balance}
+    .hero h1 span{display:block}.hero h1 span:first-child{margin-left:clamp(28px,3vw,48px)}
+    .hero p{max-width:570px;margin:0;color:#3F3932;font-size:clamp(15px,1.14vw,17px);font-weight:500;line-height:1.85;letter-spacing:.02em;text-wrap:pretty}
+    .actions{margin-top:38px;gap:30px;align-items:center}
+    .button{min-height:50px;padding:13px 23px;border-radius:11px;letter-spacing:.02em;transition:background-color .22s ease,border-color .22s ease,color .22s ease,box-shadow .22s ease,transform .22s ease}
+    .primary{background:var(--brick);color:var(--surface);box-shadow:0 12px 25px rgb(125 57 46 / .14)}.primary:hover{background:var(--brick-dark);box-shadow:0 15px 30px rgb(125 57 46 / .2)}
+    .text-link{padding:9px 0;border-bottom:1px solid var(--ink);font-size:15px;font-weight:600}.text-link:hover{color:var(--brick);border-color:var(--brick)}
+    .ghost,.contact .ghost{background:transparent;border-color:var(--line)!important;color:var(--ink)!important}.ghost:hover{border-color:var(--brick)!important;background:var(--panel)}
+    .hero-method{display:grid;grid-template-columns:repeat(3,1fr);width:min(760px,62vw);margin:0 0 0 auto;padding:24px 0 0;border-top:1px solid rgb(248 245 239 / .38);color:var(--surface);list-style:none;text-shadow:0 2px 18px rgb(27 26 24 / .5)}
+    .hero-method li{min-height:88px;padding:0 24px;border-left:1px solid rgb(248 245 239 / .26)}.hero-method li:first-child{padding-left:0;border-left:0}.hero-method small{display:block;color:#D5A08F;font:500 12px "DM Mono",monospace;letter-spacing:.08em}.hero-method strong{display:block;margin:4px 0 2px;font-family:"Noto Serif TC","Songti TC",serif;font-size:22px;letter-spacing:.08em}.hero-method span{color:rgb(248 245 239 / .82);font-size:12px;line-height:1.55}
+    section{padding:124px 0}
+    .about,.insights{background:var(--surface)}.services,.portfolio{background:var(--cloud)}.about-grid{gap:112px}.about-copy{font-size:17px;line-height:1.95;color:var(--muted)}.side-note{max-width:360px;border-left-color:var(--brick);color:var(--muted)}
+    h2{max-width:760px;font-family:"Noto Serif TC","Songti TC",serif;font-size:clamp(31px,3.7vw,51px);font-weight:700;letter-spacing:-.052em;line-height:1.25}
     .section-head{max-width:720px;margin-bottom:56px}.section-head p{max-width:620px;font-size:16px;line-height:1.85;color:var(--muted)}
-    .cards{grid-template-columns:1.16fr .91fr .93fr;gap:16px}.card,.case,.article,.portfolio-item{border-color:var(--line);border-radius:var(--radius);background:var(--panel);box-shadow:0 1px 1px rgb(24 34 48 / .025)}
-    .card{min-height:276px;padding:32px}.card:nth-child(1){background:linear-gradient(145deg,rgb(74 99 200 / .10),rgb(252 252 253 / .88) 64%)}.card:hover{border-color:rgb(74 99 200 / .34);box-shadow:0 18px 42px rgb(24 34 48 / .08)}
+    .brand span,.proof strong,.number,.article a{color:inherit}.number,.article a{color:var(--brick)}
+    .cards{grid-template-columns:1.16fr .91fr .93fr;gap:16px}.card,.case,.article,.portfolio-item{border-color:var(--line);border-radius:var(--radius);background:var(--panel);box-shadow:0 1px 1px rgb(27 26 24 / .025)}
+    .card{min-height:276px;padding:32px}.card:nth-child(1){background:linear-gradient(145deg,rgb(154 73 57 / .09),var(--panel) 66%)}.card:hover{border-color:rgb(154 73 57 / .42);box-shadow:0 18px 42px rgb(27 26 24 / .08)}
     .card h3,.case h3,.article h3{font-weight:700;letter-spacing:-.037em}.card p,.article p{color:var(--muted);line-height:1.8}.number,.case small{font-size:11px;letter-spacing:.09em}
-    .case-grid{grid-template-columns:1.12fr .88fr 1fr;gap:16px}.case{min-height:292px;padding:30px}.case,.case:nth-child(n){background:var(--panel);color:var(--ink)}.case small{color:var(--blue)}.case p{font-size:14px}.outcome{color:var(--ink);font-size:13px}
-    .articles{gap:16px}.article{min-height:236px;padding:28px}.article:first-child{background:linear-gradient(145deg,rgb(74 99 200 / .10),var(--panel) 70%)}.article a{display:inline-block;margin-top:6px}
-    .contact{padding:112px 0;background:linear-gradient(180deg,var(--surface),rgb(74 99 200 / .055))}.contact-box{padding:42px;border:1px solid var(--line);border-radius:var(--radius);background:rgb(252 252 253 / .7);box-shadow:inset 0 1px 0 rgb(255 255 255 / .72),0 20px 55px rgb(24 34 48 / .055)}.contact-box p{color:var(--muted)}
-    footer{padding:34px 0;border-top:1px solid var(--line);color:var(--muted)}.footer-inner span{color:var(--muted)}
-    .portfolio-item{overflow:hidden}.portfolio-item figcaption{padding:16px 19px;color:var(--ink);font-size:14px}.portfolio-item video,.portfolio-item img{filter:saturate(.84) contrast(1.02)}
-    a:focus-visible,button:focus-visible{outline-color:var(--blue);outline-offset:4px}.button:active{transform:translateY(1px) scale(.985)!important}
-    @media (prefers-reduced-transparency:reduce){.contact-box,.circle{background:var(--panel);backdrop-filter:none}}
-    @media (prefers-color-scheme:dark){:root{--ink:#e7ecf3;--navy:#e7ecf3;--blue:#90a4ff;--cyan:#90a4ff;--cloud:#101721;--surface:#131c27;--panel:#182331;--line:#2b3a4d;--muted:#abb7c5}.hero{background:radial-gradient(circle at 84% 18%,rgb(144 164 255 / .18),transparent 25%),radial-gradient(circle at 66% 82%,rgb(144 164 255 / .08),transparent 29%),var(--surface)}.primary{color:#131c27;background:var(--blue)}.primary:hover{background:#a8b8ff}.ghost,.contact .ghost{background:rgb(24 35 49 / .82)}.circle{background:rgb(24 35 49 / .45);box-shadow:inset 0 1px 0 rgb(255 255 255 / .10),0 25px 60px rgb(0 0 0 / .2)}.tag{background:rgb(24 35 49 / .88);color:var(--ink);box-shadow:0 7px 20px rgb(0 0 0 / .18)}.core{background:linear-gradient(145deg,#a8b8ff,#7086e6);color:#131c27}.card:nth-child(1),.article:first-child{background:linear-gradient(145deg,rgb(144 164 255 / .16),var(--panel) 70%)}.contact{background:linear-gradient(180deg,var(--surface),rgb(144 164 255 / .07))}.contact-box{background:rgb(24 35 49 / .74);box-shadow:inset 0 1px 0 rgb(255 255 255 / .08),0 20px 55px rgb(0 0 0 / .16)}.portfolio-item video,.portfolio-item img{filter:saturate(.72) contrast(1.05) brightness(.88)}}
-    @media(max-width:760px){.wrap{width:min(100% - 32px,1180px)}.nav{height:68px}.hero-grid{gap:18px}.cards,.case-grid{grid-template-columns:1fr}.card,.case{min-height:auto}.about-grid{gap:34px}section{padding:84px 0}.contact{padding:72px 0}.contact-box{padding:26px}.portfolio-grid{gap:16px}}
+    .work,footer{background:var(--navy);color:var(--surface)}.work .eyebrow,.case small{color:#D5A08F}.work .section-head p,.case p{color:#C9C2B8}
+    .case-grid{grid-template-columns:1.12fr .88fr 1fr;gap:16px}.case{min-height:292px;padding:30px;border-color:#4A4540;background:linear-gradient(150deg,#302D2A,var(--navy));color:var(--surface)}.outcome{color:var(--surface);font-size:13px}
+    .articles{gap:16px}.article{min-height:236px;padding:28px}.article:first-child{background:linear-gradient(145deg,rgb(154 73 57 / .1),var(--panel) 72%)}.article a{display:inline-block;margin-top:6px}
+    .contact{padding:112px 0;background:linear-gradient(180deg,var(--surface),rgb(170 135 81 / .12))}.contact-box{padding:42px;border:1px solid var(--line);border-radius:var(--radius);background:rgb(248 245 239 / .74);box-shadow:inset 0 1px 0 rgb(255 255 255 / .65),0 20px 55px rgb(27 26 24 / .055)}.contact-box p{color:var(--muted)}
+    footer{padding:34px 0;border-top:1px solid #4A4540}.footer-inner span{color:#AFA79D}
+    .portfolio-item{overflow:hidden}.portfolio-item figcaption{padding:16px 19px;color:var(--ink);font-size:14px}.portfolio-item video,.portfolio-item img{filter:saturate(.7) contrast(1.03)}
+    a:focus-visible,button:focus-visible{outline:3px solid var(--brick);outline-offset:4px}.button:active{transform:translateY(1px) scale(.985)!important}
+    @media (prefers-reduced-transparency:reduce){.contact-box{background:var(--surface)}}
+    @media(max-width:1080px){
+      .hero-copy-inner{width:min(570px,52vw);margin-left:clamp(220px,25vw,300px)}.hero-method{width:min(700px,68vw)}.links{gap:18px}
+    }
+    @media(max-width:760px){
+      .wrap{width:min(100% - 32px,1180px)}.nav{height:68px;padding:0 18px}
+      .links{display:none}.links.is-open{display:flex;position:absolute;top:68px;right:16px;flex-direction:column;gap:16px;width:min(240px,calc(100vw - 32px));padding:22px;background:var(--navy);color:var(--surface);box-shadow:0 16px 34px rgb(27 26 24 / .2)}.links.is-open a:hover{color:#D5A08F}.menu{display:block}
+      .hero,.hero-stage,.hero-copy{min-height:100dvh}.hero-media img{object-position:57% center}
+      .hero-copy{padding:116px 20px 22px}.hero-copy-inner{align-self:center;width:min(72vw,330px);margin:0 4vw 0 auto}.hero .eyebrow{margin-left:38px;font-size:9px;letter-spacing:.13em}.hero h1{margin:17px 0 20px;font-size:clamp(42px,12vw,56px);letter-spacing:-.07em}.hero h1 span:first-child{margin-left:28px}.hero p{font-size:14px;line-height:1.75}.actions{margin-top:26px;gap:18px}.button{min-height:46px;padding:11px 17px}.text-link{font-size:14px}
+      .hero-method{width:100%;grid-template-columns:repeat(3,1fr);margin-top:34px;padding-top:16px}.hero-method li,.hero-method li:first-child{min-height:auto;padding:0 11px;border-top:0;border-left:1px solid rgb(248 245 239 / .24)}.hero-method li:first-child{padding-left:0;border-left:0}.hero-method strong{font-size:18px}.hero-method span{font-size:10px}
+      .cards,.case-grid{grid-template-columns:1fr}.card,.case{min-height:auto}.about-grid{gap:34px}section{padding:84px 0}.contact{padding:72px 0}.contact-box{padding:26px}.portfolio-grid{gap:16px}
+    }
   </style>
 </head>
 <body>
-<header class="hero" id="home"><nav class="nav wrap" aria-label="主要導覽"><a class="brand" href="#home" aria-label="陳芃仁 AI Strategy 首頁">陳<span>芃仁</span> / AI Strategy</a><div class="links" id="primary-navigation"><a href="#about">關於我</a><a href="#services">解決方案</a><a href="#work">案例</a><a href="#insights">觀點</a><a href="#contact">聯絡我</a></div><button class="menu" id="menu" type="button" aria-label="開啟選單" aria-controls="primary-navigation" aria-expanded="false">☰</button></nav><div class="hero-grid wrap"><div><div class="eyebrow">AI strategy · automation · execution</div><h1>讓 AI 成為<br>真正的成長動能。</h1><p>我協助團隊把生成式 AI、流程自動化與產品策略，轉化為可執行、可衡量、可持續優化的成果。</p><div class="actions"><a class="button primary" href="#contact">開始一場策略對話 →</a><a class="button ghost" href="#work">查看案例</a></div></div><div class="orbit" aria-label="AI 專業能力：策略、產品、流程和資料"><div class="circle"><div class="core">AI<br>IMPACT</div><span class="tag t1">Strategy</span><span class="tag t2">Automation</span><span class="tag t3">Product</span><span class="tag t4">Data</span></div></div></div></header>
-<div class="proof"><ul class="wrap proof-grid" aria-label="合作方法"><li><strong>01 / 對焦</strong><span>從真實營運問題開始</span></li><li><strong>02 / 落地</strong><span>把技術化為可用流程</span></li><li><strong>03 / 優化</strong><span>以數據持續驗證成果</span></li></ul></div>
+<header class="hero" id="home">
+  <nav class="nav" aria-label="主要導覽">
+    <div class="links" id="primary-navigation"><a href="#about">關於我</a><a href="#services">解決方案</a><a href="#work">案例</a><a href="#insights">觀點</a><a href="#contact">聯絡我</a></div>
+    <button class="menu" id="menu" type="button" aria-label="開啟選單" aria-controls="primary-navigation" aria-expanded="false">☰</button>
+  </nav>
+  <div class="hero-stage">
+    <div class="hero-media">
+      <picture><source srcset="assets/images/brand-v2/architectural-threshold.webp" type="image/webp"><img src="assets/images/brand-v2/architectural-threshold.png" alt="光線穿過建築門洞，象徵從複雜問題走向清晰成果" width="1122" height="1402" fetchpriority="high" decoding="async"></picture>
+    </div>
+    <div class="hero-copy">
+      <div class="hero-copy-inner">
+        <div class="eyebrow">AI strategy · automation · execution</div>
+        <h1><span>把問題拆開，</span> <span>讓成長發生。</span></h1>
+        <p>將生成式 AI、流程自動化與產品策略，轉化為可執行、可衡量的成果。</p>
+        <div class="actions"><a class="button primary" href="#contact">開始策略對話 →</a><a class="text-link" href="#work">查看案例</a></div>
+      </div>
+      <ol class="hero-method" aria-label="合作方法">
+        <li><small>01</small> <strong>對焦</strong> <span>從真實問題開始</span></li>
+        <li><small>02</small> <strong>落地</strong> <span>把技術變成流程</span></li>
+        <li><small>03</small> <strong>優化</strong> <span>以數據驗證成果</span></li>
+      </ol>
+    </div>
+  </div>
+</header>
 <section class="about" id="about"><div class="wrap about-grid"><div><div class="eyebrow">About me</div><h2>技術的價值，來自被真正使用。</h2><div class="side-note">不只提供工具或建議，而是成為共同拆解問題、設計路徑與推動成果的夥伴。</div></div><div class="about-copy"><p>陳芃仁致力於探索人工智慧如何真正解決企業與個人的現實問題。我相信，AI 的價值不在於追逐技術名詞，而在於將複雜能力轉化為可執行、可衡量且能持續優化的工作流程。</p><p>從生成式 AI 應用、流程自動化到企業導入策略，我以使用者需求與商業成果為起點，協助團隊降低重複作業、加速決策，並建立具擴展性的數位能力。</p><p>我持續追蹤模型、開發工具與產業應用趨勢，同時重視資料安全、流程治理與組織協作，讓每項創新都能成為長期的成長動能。</p></div></div></section>
 <section class="services" id="services"><div class="wrap"><div class="section-head"><div class="eyebrow">Solutions</div><h2>從想法到成果，建立能持續進化的 AI 能力。</h2><p>依據組織目標、既有流程與團隊成熟度，規劃務實可行的導入路徑。</p></div><div class="cards"><article class="card"><div class="number">01 / AI STRATEGY</div><h3>AI 轉型策略</h3><p>盤點高價值場景，設計導入藍圖、優先順序與成效衡量方式。</p></article><article class="card"><div class="number">02 / WORKFLOW</div><h3>提示詞與自動化</h3><p>將重複作業重構為可靠流程，結合提示詞設計、知識庫與自動化工具。</p></article><article class="card"><div class="number">03 / PRODUCT</div><h3>AI 產品落地</h3><p>從需求探索、MVP 到迭代驗證，讓 AI 產品對使用者與商業目標都有效。</p></article></div></div></section>
 <section class="work" id="work"><div class="wrap"><div class="section-head"><div class="eyebrow">Selected work</div><h2>以可驗證的改變，呈現 AI 的影響力。</h2><p>以下為可替換的案例呈現範例；正式上線時可補入專案名稱與實際成果。</p></div><div class="case-grid"><article class="case"><small>CASE 01 / SERVICE</small><h3>智慧客服與知識庫流程設計</h3><p>整合常見問題、作業規範與服務情境，建立能持續更新的回覆架構。</p><div class="outcome">成果焦點：縮短回應時間，提升服務一致性</div></article><article class="case"><small>CASE 02 / OPERATIONS</small><h3>內部工作流程 AI 化</h3><p>重新梳理高頻、重複的行政與內容產製工作，打造團隊可共用的自動化流程。</p><div class="outcome">成果焦點：降低重工，釋放團隊產能</div></article><article class="case"><small>CASE 03 / PRODUCT</small><h3>AI 產品 MVP 策略與驗證</h3><p>以使用者痛點與商業假設為核心，定義 MVP 範圍、測試機制與迭代方向。</p><div class="outcome">成果焦點：加速驗證，聚焦投資決策</div></article></div></div></section>
 <section class="insights" id="insights"><div class="wrap"><div class="section-head"><div class="eyebrow">Insights</div><h2>把技術趨勢，翻譯成行動策略。</h2></div><div class="articles"><article class="article"><div class="number">FEATURED</div><h3>企業導入生成式 AI 前，先釐清的三個營運問題</h3><p>別急著選工具。從任務、資料與風險，建立真正能落地的優先順序。</p><a href="#contact">閱讀觀點 →</a></article><article class="article"><div class="number">WORKFLOW</div><h3>讓提示詞成為可複製的團隊能力</h3><p>從個人技巧走向標準化流程的設計方法。</p><a href="#contact">閱讀觀點 →</a></article><article class="article"><div class="number">PRODUCT</div><h3>如何衡量 AI 專案是否真的有效？</h3><p>以效率、品質與採用率建立簡潔的驗證框架。</p><a href="#contact">閱讀觀點 →</a></article></div></div></section>
 <section class="contact" id="contact"><div class="wrap contact-box"><div><div class="eyebrow">Let's build</div><h2>有一個值得被 AI 解決的問題？</h2><p>無論是 AI 導入策略、流程自動化，或產品想法驗證，歡迎分享你正在面對的挑戰。我們從一場聚焦的對話開始。</p></div><div class="contact-list"><a class="button primary" href="mailto:hello@example.com?subject=AI%20合作洽詢">Email 洽詢 ↗</a><a class="button ghost" style="color:var(--navy);border-color:#8ea7d4" href="#home">回到首頁 ↑</a></div></div></section>
 <footer><div class="wrap footer-inner"><div>© 2026 陳芃仁 / AI Strategy</div><span>生成式 AI・自動化・企業導入</span></div></footer>
-<script>document.getElementById('menu').addEventListener('click',()=>{const b=document.getElementById('menu'),e=document.getElementById('primary-navigation'),isOpen=e.style.display==='flex';e.style.display=isOpen?'none':'flex';e.style.cssText+=';position:absolute;top:70px;right:20px;background:#26301B;padding:18px;flex-direction:column;border:1px solid #66794A;border-radius:8px;';b.setAttribute('aria-expanded',String(!isOpen));b.setAttribute('aria-label',isOpen?'開啟選單':'關閉選單');});</script>
+<script>document.getElementById('menu').addEventListener('click',()=>{const button=document.getElementById('menu'),navigation=document.getElementById('primary-navigation'),isOpen=navigation.classList.toggle('is-open');button.setAttribute('aria-expanded',String(isOpen));button.setAttribute('aria-label',isOpen?'關閉選單':'開啟選單');});</script>
 <section class="portfolio" id="portfolio"><div class="wrap"><div class="section-head"><div class="eyebrow">Portfolio</div><h2>作品集展示</h2><p>以純畫面呈現近期作品與視覺成果。</p></div><div class="portfolio-grid"><figure class="portfolio-item portfolio-item--wide"><video autoplay muted loop playsinline preload="metadata" aria-label="來大自然裡好好休息一晚影片作品"><source src="assets/videos/陳芃仁-來大自然裡 好好休息一晚.mp4" type="video/mp4">您的瀏覽器不支援影片播放。</video></figure><figure class="portfolio-item"><img src="assets/images/陳芃仁-髮廊校園招募計畫.png" alt="髮廊校園招募計畫作品" loading="lazy" decoding="async"></figure><figure class="portfolio-item"><img src="assets/images/AI 助攻，思考在我.png" alt="AI 助攻視覺作品" loading="lazy" decoding="async"></figure><figure class="portfolio-item"><img src="assets/images/儀錶版.png" alt="儀錶版視覺作品" loading="lazy" decoding="async"></figure><figure class="portfolio-item"><img src="assets/images/陳芃仁-餅乾DM.png" alt="餅乾 DM 視覺作品" loading="lazy" decoding="async"></figure></div></div></section>
 <script>
 window.addEventListener('DOMContentLoaded', () => {
@@ -157,24 +205,28 @@ window.addEventListener('DOMContentLoaded', () => {
   mm.add('(prefers-reduced-motion: no-preference)', () => {
     const intro = gsap.timeline({ defaults: { duration: 0.72, ease: 'power3.out' } });
     intro
-      .from('.nav', { y: -22, autoAlpha: 0 })
-      .from('.hero .eyebrow', { y: 22, autoAlpha: 0 }, '-=0.34')
-      .from('.hero h1', { y: 36, autoAlpha: 0 }, '-=0.46')
-      .from('.hero p', { y: 24, autoAlpha: 0 }, '-=0.48')
-      .from('.hero .actions a', { y: 18, autoAlpha: 0, stagger: 0.12 }, '-=0.4')
-      .from('.orbit', { scale: 0.86, rotation: -5, autoAlpha: 0, duration: 0.95 }, '-=0.7');
+      .from('.nav', { y: -22 })
+      .from('.hero .eyebrow', { y: 22 }, '-=0.34')
+      .from('.hero h1', { y: 36 }, '-=0.46')
+      .from('.hero p', { y: 24 }, '-=0.48')
+      .from('.hero .actions a', { y: 18, stagger: 0.12 }, '-=0.4')
+      .from('.hero-method > li', { y: 20, stagger: 0.1 }, '-=0.45');
 
-    gsap.to('.core', { scale: 1.045, duration: 2.1, ease: 'sine.inOut', repeat: -1, yoyo: true });
+    gsap.to('.hero-media img', {
+      yPercent: 7,
+      ease: 'none',
+      scrollTrigger: { trigger: '.hero', start: 'top top', end: 'bottom top', scrub: 0.8 }
+    });
 
     const revealItems = gsap.utils.toArray([
       '.proof-grid > li', '.section-head', '.about-grid > div', '.service-keywords li',
       '.card', '.case', '.article', '.contact-box > div', '.portfolio-item'
     ]);
-    gsap.set(revealItems, { autoAlpha: 0, y: 28 });
+    gsap.set(revealItems, { y: 28 });
     ScrollTrigger.batch(revealItems, {
       start: 'top 86%', once: true, interval: 0.12,
       onEnter: batch => gsap.to(batch, {
-        autoAlpha: 1, y: 0, duration: 0.7, ease: 'power3.out', stagger: 0.11, overwrite: 'auto'
+        y: 0, duration: 0.7, ease: 'power3.out', stagger: 0.11, overwrite: 'auto'
       })
     });
 
