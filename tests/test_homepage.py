@@ -168,6 +168,17 @@ class HomepageHeroTests(unittest.TestCase):
         favicon_path = ROOT / favicons[0]["attrs"]["href"]
         self.assertTrue(favicon_path.is_file())
 
+    def test_contact_and_footer_are_the_final_blocks_after_portfolio(self):
+        page_landmarks = [
+            (element["tag"], element["attrs"].get("id"))
+            for element in self.parser.elements
+            if element["tag"] in {"section", "footer"}
+        ]
+        self.assertEqual(
+            page_landmarks[-3:],
+            [("section", "portfolio"), ("section", "contact"), ("footer", None)],
+        )
+
 
 if __name__ == "__main__":
     unittest.main()
